@@ -1,2 +1,7 @@
 *.egg-info/
-__pycache__/**/*
+__pycache__/
+.pytest_cache/
+.venv/
+*.enc.partial
+*.dec.partial
+*.py[cod]
