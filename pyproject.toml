@@ -1,0 +1,18 @@
+[project]
+name = "cryptfile"
+version = "0.1.0"
+description = "A file encryption CLI built around correct AES-256-GCM usage"
+requires-python = ">=3.9"
+dependencies = [
+    "cryptography>=41.0.0",
+]
+
+[project.scripts]
+cryptfile = "cryptfile.cli:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["cryptfile"]
